@@ -33,8 +33,8 @@ Follow these steps to get the application running locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/tutor-crm.git
-cd tutor-crm
+git clone https://github.com/kapskapskaps/petrovichcrmv4.git
+cd petrovichcrmv4
 ```
 
 ### 2. Configure Environment Variables
