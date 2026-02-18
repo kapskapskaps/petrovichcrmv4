@@ -1,0 +1,13 @@
+
+{
+  "name": "tutor-crm-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Tutor CRM",
+  "private": true,
+  "scripts": {
+    "start": "http-server -p 8080 ."
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Tutor CRM",
+  "description": "A CRM system for tutors to manage students and lessons with a weekly calendar view. Features include mass lesson generation, individual lesson notes, and a clean, responsive interface.",
+  "requestFramePermissions": []
+}
